@@ -17,7 +17,7 @@ class OnboardingScreen extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              Image.asset("assets/images/onboarding.png"),
+              Image.asset('assets/images/on_boarding.png', width: 222, height: 224),
               const SizedBox(height: 45),
               const Text(
                 "Help your path to health\ngoals with happiness",

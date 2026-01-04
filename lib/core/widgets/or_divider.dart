@@ -5,33 +5,72 @@ class OrDivider extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final size = MediaQuery.of(context).size;
+    final iconSize = size.width * 0.08;
+
     return Column(
-      spacing: 15,
       children: [
         Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            SizedBox(
-              width: 100,
-              child: Divider(thickness: 1, color: Color(0xff616161)),
+            Container(
+              width: size.width * 0.20,
+              height: 1,
+              decoration: const BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.centerRight,
+                  end: Alignment.centerLeft,
+                  colors: [Color(0xFF9E9E9E), Color(0x409E9E9E)],
+                ),
+              ),
             ),
-            Text(
-              " Or continue with ",
-              style: TextStyle(color: Color(0xff616161)),
+
+            const Padding(
+              padding: EdgeInsets.symmetric(horizontal: 12),
+              child: Text(
+                "Or continue with",
+                style: TextStyle(
+                  color: Color(0xFF7A7A7A),
+                  fontSize: 14,
+                  fontWeight: FontWeight.w500,
+                ),
+              ),
             ),
-            SizedBox(
-              width: 100,
-              child: Divider(thickness: 1, color: Color(0xff616161)),
+
+            Container(
+              width: size.width * 0.20,
+              height: 1,
+              decoration: const BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.centerLeft,
+                  end: Alignment.centerRight,
+                  colors: [Color(0xFF9E9E9E), Color(0x409E9E9E)],
+                ),
+              ),
             ),
           ],
         ),
+        const SizedBox(height: 18),
         Row(
-          spacing: 18,
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Image.asset("assets/images/google.png"),
-            Image.asset("assets/images/apple.png"),
-            Image.asset("assets/images/facebook.png"),
+            Image.asset(
+              "assets/images/google.png",
+              width: iconSize,
+              height: iconSize,
+            ),
+            SizedBox(width: size.width * 0.05),
+            Image.asset(
+              "assets/images/apple.png",
+              width: iconSize,
+              height: iconSize,
+            ),
+            SizedBox(width: size.width * 0.05),
+            Image.asset(
+              "assets/images/facebook.png",
+              width: iconSize,
+              height: iconSize,
+            ),
           ],
         ),
       ],
