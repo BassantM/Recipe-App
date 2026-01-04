@@ -27,90 +27,99 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       body: Padding(
-        padding: const EdgeInsets.all(15.0),
-        child: Column(
-          children: [
-            Row(
-              children: const [
-                Icon(
-                  Icons.wb_sunny_outlined,
-                  size: 35,
-                  color: AppColors.accent,
-                ),
-                Text(
-                  " Good Morning",
-                  style: TextStyle(
-                    color: AppColors.bodyText,
-                    fontSize: 18,
-                    fontWeight: FontWeight.w500,
+          padding: const EdgeInsets.all(15.0),
+          child: Column(
+            children: [
+              Row(
+                children: const [
+                  Icon(
+                    Icons.wb_sunny_outlined,
+                    size: 35,
+                    color: AppColors.accent,
                   ),
-                ),
-                Spacer(),
-                Icon(Icons.shopping_cart),
-              ],
-            ),
-            const SizedBox(height: 15),
-            Row(
-              children: [
-                const Text("Category", style: AppTextStyles.sectionTitle),
-                const Spacer(),
-                TextButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) {
-                          return FavouriteScreen();
-                        },
-                      ),
-                    );
-                  },
-                  child: const Text(
-                    "See All",
+                  Text(
+                    " Good Morning",
                     style: TextStyle(
-                      color: AppColors.primary,
+                      color: AppColors.bodyText,
                       fontSize: 18,
-                      fontWeight: FontWeight.bold,
+                      fontWeight: FontWeight.w500,
                     ),
                   ),
-                ),
-              ],
-            ),
-
-            SizedBox(
-              height: 60,
-              child: ListView.builder(
-                scrollDirection: Axis.horizontal,
-                itemCount: categories.length,
-                itemBuilder: (context, index) {
-                  final isSelected = selectedIndex == index;
-                  return CustomeCategoryButton(
-                    text: categories[index],
-                    isSelected: isSelected,
-                    onTap: () => setState(() => selectedIndex = index),
-                  );
-                },
+                  Spacer(),
+                  Icon(Icons.shopping_cart),
+                ],
               ),
-            ),
-
-            const SizedBox(height: 12),
-
-            Expanded(
-              child: GridView.builder(
-                gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                  crossAxisCount: 2,
-                  crossAxisSpacing: 12,
-                  mainAxisSpacing: 12,
-                  childAspectRatio: 3 / 4,
-                ),
-                itemCount: 8,
-                itemBuilder: (context, index) {
-                  return const CustomeFoodCard();
-                },
+              const SizedBox(height: 15),
+              Row(
+                children: [
+                  const Text("Category", style: AppTextStyles.sectionTitle),
+                  const Spacer(),
+                  TextButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) {
+                            return FavouriteScreen();
+                          },
+                        ),
+                      );
+                    },
+                    child: const Text(
+                      "See All",
+                      style: TextStyle(
+                        color: AppColors.primary,
+                        fontSize: 18,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                  ),
+                ],
               ),
-            ),
-          ],
+
+              SizedBox(
+                height: 60,
+                child: ListView.builder(
+                  scrollDirection: Axis.horizontal,
+                  itemCount: categories.length,
+                  itemBuilder: (context, index) {
+                    final isSelected = selectedIndex == index;
+                    return CustomeCategoryButton(
+                      text: categories[index],
+                      isSelected: isSelected,
+                      onTap: () => setState(() => selectedIndex = index),
+                    );
+                  },
+                ),
+              ),
+
+              const SizedBox(height: 12),
+
+              Expanded(
+                child: GridView.builder(
+                  gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+                    crossAxisCount: 2,
+                    crossAxisSpacing: 12,
+                    mainAxisSpacing: 12,
+                    childAspectRatio: 3 / 4,
+                  ),
+                  itemCount: 8,
+                  itemBuilder: (context, index) {
+                    return const CustomeFoodCard();
+                  },
+                ),
+              ),
+            ],
+          ),
         ),
+      bottomNavigationBar: BottomNavigationBar(
+        selectedItemColor: AppColors.primary,
+        unselectedItemColor: AppColors.bodyText,
+        items: const [
+          BottomNavigationBarItem(icon: Icon(Icons.home_outlined), label: ''),
+          BottomNavigationBarItem(icon: Icon(Icons.favorite_border), label: ''),
+          BottomNavigationBarItem(icon: Icon(Icons.person_outline), label: ''),
+        ],
       ),
     );
   }
