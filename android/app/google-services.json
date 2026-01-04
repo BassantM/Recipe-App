@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "530277411910",
+    "project_id": "flutter-nti",
+    "storage_bucket": "flutter-nti.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530277411910:android:da3d6c260683c2cd16ae47",
+        "android_client_info": {
+          "package_name": "com.example.noteit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxOY1tWkPxjTVAcpyCsxdrcdB7hPESIXU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530277411910:android:6b857bdbc449cd1a16ae47",
+        "android_client_info": {
+          "package_name": "com.example.project_10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxOY1tWkPxjTVAcpyCsxdrcdB7hPESIXU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:530277411910:android:6cfa9a7c4832759416ae47",
+        "android_client_info": {
+          "package_name": "com.example.test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxOY1tWkPxjTVAcpyCsxdrcdB7hPESIXU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
