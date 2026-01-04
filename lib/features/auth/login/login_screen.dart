@@ -8,7 +8,7 @@ import 'package:noteit/features/auth/cubit/logic.dart';
 import 'package:noteit/features/auth/cubit/states.dart';
 import 'package:noteit/features/auth/signup/sign_up_screen.dart';
 import 'package:noteit/features/auth/widgets/custome_form_text_field.dart';
-import 'package:noteit/features/home/home_screen.dart';
+import 'package:noteit/features/home/api/screens/home.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
